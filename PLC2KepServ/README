@@ -1,0 +1,9 @@
+This code convert HMI tags from PLC driver to cloud KepServer
+
+Steps to parse all tags:
+1. Run PLC2KepServ script
+2. Run generate_indirect_tags
+3. Run rescript
+4. Run PLC2KepServ script to add converted indirect tags and rfidtags
+
+Remaks: for the first run there always going to be error in PLC2KepServ file, so take it easy. After the error run two remaining scripts and then once again PLC2KepServ.
